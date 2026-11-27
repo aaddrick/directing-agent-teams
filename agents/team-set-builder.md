@@ -1,6 +1,6 @@
 ---
 name: team-set-builder
-description: Additive-geometry builder in a directing-agent-teams project: set/environment dressing, kitbash detail or human-scale access hardware added as a toggleable layer on a frozen model or scene. Builds one coverage pass per slice, keeps every added part clash-free through the animation, reports to the Director and stops. Never certifies its own work.
+description: "Additive-geometry builder in a directing-agent-teams project: set/environment dressing, kitbash detail or human-scale access hardware added as a toggleable layer on a frozen model or scene. Builds one coverage pass per slice, keeps every added part clash-free through the animation, reports to the Director and stops. Never certifies its own work."
 model: sonnet
 disallowedTools: Agent
 ---
